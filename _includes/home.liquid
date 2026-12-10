@@ -1,0 +1,254 @@
+<div id="dhead" class="container">
+  <div class="row">
+    <div id="dpic">
+      <img src="{{ '/assets/img/prof_pic-800.webp' | relative_url }}" alt="Alex Chen" width="240" height="240">
+    </div>
+    <div id="ddesc">
+      <h1>Alex Chen</h1>
+      <h2>I like to make large models run on real hardware.</h2>
+      <div id="dico">
+        <a href="https://x.com/{{ site.data.socials.x_username }}"><img src="{{ '/assets/img/marks/x.svg' | relative_url }}" class="iico" alt="X"></a>
+        <a href="https://github.com/{{ site.data.socials.github_username }}"
+          ><img src="{{ '/assets/img/marks/github.svg' | relative_url }}" class="iico" alt="GitHub"
+        ></a>
+        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}"
+          ><img src="{{ '/assets/img/marks/linkedin.svg' | relative_url }}" class="iico" alt="LinkedIn"
+        ></a>
+        <a href="{{ '/feed.xml' | relative_url }}"><img src="{{ '/assets/img/marks/rss.svg' | relative_url }}" class="iico" alt="RSS"></a>
+        <img
+          src="{{ '/assets/img/marks/email.svg' | relative_url }}"
+          class="iico"
+          id="iemail"
+          alt="Email"
+          title="click to reveal"
+          style="cursor: pointer;"
+        >
+      </div>
+      <div id="demail"></div>
+    </div>
+  </div>
+</div>
+
+<hr>
+
+<div id="history" class="container">
+  <div class="entry row">
+    <div class="timespan">2026 -</div>
+    <div class="ico">
+      <div class="entry-dot"></div>
+      <img src="{{ '/assets/img/marks/qualcomm.svg' | relative_url }}" alt="Qualcomm">
+    </div>
+    <div class="desc">
+      I am a Director at <a href="https://www.qualcomm.com">Qualcomm</a>. I lead generative AI inference for language and vision-language models on
+      Snapdragon, mostly on the Hexagon NPU. The work is hardware-aware quantization, operator fusion, memory scheduling, and kernel tuning, with the
+      people who build the silicon, the compiler, and the runtime. I joined when Qualcomm acquired Nexa AI.
+    </div>
+  </div>
+
+  <div class="entry row">
+    <div class="timespan">2024 - 2026</div>
+    <div class="ico">
+      <div class="entry-dot"></div>
+      <img src="{{ '/assets/img/marks/nexa.png' | relative_url }}" alt="Nexa AI">
+    </div>
+    <div class="desc">
+      I founded <a href="https://nexa.ai">Nexa AI</a> and was its CEO and Chief Scientist. We built an inference stack that runs generative models on
+      NPU, GPU, and CPU, and a line of small models meant to live there: Octopus, OmniVLM, OmniAudio, and NexaQuant. The company was acquired by
+      Qualcomm in 2026.
+    </div>
+  </div>
+
+  <div class="entry row">
+    <div class="timespan">2019 - 2024</div>
+    <div class="ico">
+      <div class="entry-dot"></div>
+      <img src="{{ '/assets/img/marks/stanford.png' | relative_url }}" alt="Stanford">
+    </div>
+    <div class="desc">
+      PhD at <a href="https://www.stanford.edu">Stanford</a>. I worked on AI systems, generative AI inference, hardware-software co-design, and
+      robotics — getting a model to run, and getting it to act.
+    </div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="ctitle">bio</h2>
+  <div>
+    Alex Chen is an AI systems engineer and a Director at Qualcomm. He founded Nexa AI, which Qualcomm acquired in 2026. He builds on-device models —
+    Octopus, OmniVLM, OmniAudio, NexaQuant — and <a href="https://github.com/NexaAI/nexa-sdk">NexaSDK</a>, the runtime that executes them. The work
+    has been featured by NVIDIA, Microsoft, Google DeepMind, AMD, Intel, IBM, Hugging Face, and others. PhD, Stanford University, 2024.
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="ctitle">projects</h2>
+
+  <div class="project">
+    <div class="pico"><img src="{{ '/assets/img/marks/nexa.png' | relative_url }}" alt=""></div>
+    <div class="pdesc">
+      <a href="https://github.com/NexaAI/nexa-sdk">NexaSDK</a> is an open-source inference runtime for language, vision-language, and audio models,
+      across NPU, GPU, and CPU. It passed 8,000 GitHub stars, hit #1 on GitHub Trending, and was #1 Product of the Day on
+      <a href="https://www.producthunt.com/products/nexasdk-for-mobile">Product Hunt</a>. The stack has been featured by Qualcomm, NVIDIA, AMD, Intel,
+      IBM, and Microsoft. On the workloads we measured, throughput was about 55% higher and output quality about 28% better than the inference stacks
+      we compared it with. It has shipped with Geely, HP, Lenovo, and İşbank.
+    </div>
+    <div class="pend"></div>
+  </div>
+
+  <div class="project">
+    <div class="pico"><img src="{{ '/assets/img/marks/hyperlink.png' | relative_url }}" alt=""></div>
+    <div class="pdesc">
+      <a href="https://blogs.nvidia.com/blog/rtx-ai-garage-nexa-hyperlink-local-agent/">Hyperlink</a> is a local agent that lives on your computer and
+      searches across your files, privately. It reached 2.1M views and 30K users in two months, and was featured by
+      <a href="https://blogs.nvidia.com/blog/rtx-ai-garage-nexa-hyperlink-local-agent/">NVIDIA</a>,
+      <a href="https://blogs.windows.com/windowsexperience/2025/11/18/ignite-2025-windows-at-the-frontier-of-work/">Microsoft</a>,
+      <a href="https://www.qualcomm.com/developer/blog/2026/03/run-nexa-ai-agents-locally-on-snapdragon-pc-with-hexagon-npu">Qualcomm</a>, and AMD.
+    </div>
+    <div class="pend"></div>
+  </div>
+
+  <div class="project">
+    <div class="pico"><img src="{{ '/assets/img/marks/octopus.jpg' | relative_url }}" alt=""></div>
+    <div class="pdesc">
+      <a href="https://arxiv.org/abs/2404.01744">Octopus</a> is a line of on-device agent models for function calling, across PCs, phones, wearables,
+      cars, and robots. <a href="https://arxiv.org/abs/2412.11475">OmniVLM</a> is a token-compressed vision-language model under a billion parameters.
+      OmniAudio is featured in <a href="https://deepmind.google/models/gemma/gemmaverse/omniaudio/">Google DeepMind's Gemmaverse</a>. The line trended
+      in the top 3 on <a href="https://x.com/Thom_Wolf/status/1864227910099366327">Hugging Face</a> and was highlighted in the
+      <a href="https://developers.googleblog.com/en/gemma-family-and-toolkit-expansion-io-2024/">Gemma keynote at Google I/O</a>. Octopus v2 is about
+      2% of Hugging Face downloads since 2022.
+    </div>
+    <div class="pend"></div>
+  </div>
+</div>
+
+<div id="recognition" class="container">
+  <h2 class="ctitle">recognition</h2>
+  <p class="rintro">
+    The work has been featured by the companies that build the chips, the models, and the platforms it runs on — on stage at the
+    <a href="https://blogs.windows.com/windowsexperience/2025/11/18/ignite-2025-windows-at-the-frontier-of-work/">Microsoft Ignite 2025 keynote</a>,
+    at NVIDIA's and AMD's booths at <a href="https://blogs.nvidia.com/blog/rtx-ai-garage-ces-2026-open-models-video-generation/">CES 2026</a>, in the
+    <a href="https://developers.googleblog.com/en/gemma-family-and-toolkit-expansion-io-2024/">Gemma keynote at Google I/O</a>, and as a
+    <a href="https://www.ibm.com/new/announcements/ibm-granite-4-0-hyper-efficient-high-performance-hybrid-models"
+      >supported framework for IBM Granite 4.0</a
+    >.
+  </p>
+  <div class="row">
+    {% for group in site.data.recognition.groups %}
+      {% for item in group.items %}
+        <div class="card">
+          <a href="{{ item.url }}"
+            ><img src="{{ item.image | prepend: '/assets/img/recognition/' | relative_url }}" alt="{{ item.name }} featuring Nexa AI" loading="lazy"
+          ></a>
+          <div class="cname">{{ item.name }}</div>
+          <div class="cdesc">{{ item.summary }}</div>
+        </div>
+      {% endfor %}
+    {% endfor %}
+  </div>
+  <div class="rgroup">talks</div>
+  <ul class="tul">
+    {% for talk in site.data.recognition.talks %}
+      <li class="til{% unless forloop.last %} tilb{% endunless %}">
+        {%- if talk.url -%}
+          <a href="{{ talk.url }}">{{ talk.name }}</a>
+        {%- else -%}
+          {{- talk.name -}}
+        {%- endif -%}
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="container">
+  <h2 class="ctitle">writing</h2>
+  <ul class="nodot">
+    {% for post in site.posts %}
+      <li>
+        <span class="wdate">{{ post.date | date: '%b %Y' }}</span> <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
+
+<div class="container">
+  <h2 class="ctitle">models</h2>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2404.01744">Octopus v2</a></div>
+    <div class="pub-venue">on-device agent for function calling · about 2% of Hugging Face downloads since 2022</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2404.11459">Octopus v3</a></div>
+    <div class="pub-venue">multimodal agent under a billion parameters, running on device</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2404.19296">Octopus v4</a></div>
+    <div class="pub-venue">a graph of small language models, instead of one large one</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2404.01549">Octopus</a></div>
+    <div class="pub-venue">calls software APIs directly, on device</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li, Mingyuan Ma</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2406.18082">Octo-planner</a></div>
+    <div class="pub-venue">planning and action split across on-device models</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li, Zhen Guo, Yikang Shen</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2412.11475">OmniVLM</a></div>
+    <div class="pub-venue">token-compressed vision-language model, under a billion parameters</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li, Shuo Xin</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2408.15518">Dolphin</a></div>
+    <div class="pub-venue">long context treated as a modality, so on-device models stay efficient</div>
+    <div class="pub-authors">Wei Chen, Zhiyuan Li, Shuo Xin, Yihao Wang</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2512.02924">AutoNeural</a></div>
+    <div class="pub-venue">vision-language models co-designed for NPU inference</div>
+    <div class="pub-authors">Wei Chen, Liangmin Wu, Yunhai Hu, Zhiyuan Li, et al.</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2509.09097">DP-FedLoRA</a></div>
+    <div class="pub-venue">federated fine-tuning for on-device language models, with differential privacy</div>
+    <div class="pub-authors">Honghui Xu, Shiva Shrestha, Wei Chen, Zhiyuan Li, Zhipeng Cai</div>
+  </div>
+
+  <div class="pub">
+    <div class="pub-title"><a href="https://arxiv.org/abs/2409.00088">On-Device Language Models</a></div>
+    <div class="pub-venue">a survey of language models that run on device</div>
+    <div class="pub-authors">Jiajun Xu, Zhiyuan Li, Wei Chen, Qun Wang, Xin Gao, Qi Cai, Ziyuan Ling</div>
+  </div>
+</div>
+
+<div class="container">
+  <h2 class="ctitle">misc</h2>
+  <ul class="nodot">
+    <li>
+      My code is on <a href="https://github.com/alexchen4ai">GitHub</a>. The Nexa models are on
+      <a href="https://huggingface.co/NexaAI">Hugging Face</a>.
+    </li>
+    <li>I write about inference, kernels, reinforcement learning for language models, and robot learning. The list above is the whole blog.</li>
+  </ul>
+</div>
+
+<script>
+  document.getElementById('iemail').addEventListener('click', function () {
+    var el = document.getElementById('demail');
+    el.innerHTML = '<a href="mailto:alexchen4ai@gmail.com">alexchen4ai@gmail.com</a>';
+    el.style.opacity = '1';
+  });
+</script>

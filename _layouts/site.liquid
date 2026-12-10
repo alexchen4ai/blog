@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.liquid %}
+    <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url | bust_css_cache }}">
+    {% if page.url != '/' %}
+      <link
+        rel="stylesheet"
+        href="{{ '/assets/css/jekyll-pygments-themes-github.css' | relative_url | bust_file_cache }}"
+      >
+    {% endif %}
+    {% if site.icon != blank and site.icon.size > 4 %}
+      <link rel="shortcut icon" href="{{ site.icon | prepend: '/assets/img/' | relative_url | bust_file_cache }}">
+    {% endif %}
+    <link rel="alternate" type="application/atom+xml" title="{{ site.data.person.name }}" href="{{ '/feed.xml' | relative_url }}">
+  </head>
+  <body>
+    {% if page.url == '/' %}
+      {% include home.liquid %}
+    {% else %}
+      <div class="container page">
+        <p class="home-link">
+          <a href="{{ '/' | relative_url }}">{{ site.data.person.name }}</a>
+        </p>
+        <hr>
+        {{ content }}
+      </div>
+    {% endif %}
+
+    {% if page.layout == 'post' and site.enable_math %}
+      <script>
+        window.MathJax = {
+          tex: {
+            tags: 'ams',
+            inlineMath: [
+              ['$', '$'],
+              ['\\(', '\\)'],
+            ],
+          },
+        };
+      </script>
+      <script
+        defer
+        id="MathJax-script"
+        src="{{ site.third_party_libraries.mathjax.url.js }}"
+        integrity="{{ site.third_party_libraries.mathjax.integrity.js }}"
+        crossorigin="anonymous"
+      ></script>
+    {% endif %}
+    {% if page.mermaid and page.mermaid.enabled %}
+      <script>
+        function determineComputedTheme() {
+          return 'light';
+        }
+      </script>
+      <script
+        defer
+        src="{{ site.third_party_libraries.mermaid.url.js }}"
+        integrity="{{ site.third_party_libraries.mermaid.integrity.js }}"
+        crossorigin="anonymous"
+      ></script>
+      <script defer src="{{ '/assets/js/mermaid-setup.js' | relative_url | bust_file_cache }}"></script>
+    {% endif %}
+  </body>
+</html>
